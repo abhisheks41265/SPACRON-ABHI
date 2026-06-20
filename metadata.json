@@ -1,0 +1,6 @@
+{
+  "name": "SPACron Theme Studio",
+  "description": "An interactive professional design system, theme companion, and fluid background engine for the SPACron mobile app, built with rich UI presets and copyable Tailwind code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
